@@ -1,180 +1,207 @@
-<h1 align="center">✨ C Nithish Reddy ✨</h1>
+<!-- ===================================================================== -->
+<!--                    C NITHISH REDDY — GITHUB PROFILE                   -->
+<!--   Save this exact file as README.md in repo: nithish-0608/nithish-0608 -->
+<!-- ===================================================================== -->
 
 <div align="center">
 
-<h3>☁️ DevOps Engineer &nbsp;|&nbsp; 🚀 Cloud & Infrastructure &nbsp;|&nbsp; ⚙️ CI/CD & Automation</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:0369a1,100:38bdf8&height=210&section=header&text=C%20Nithish%20Reddy&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=DevOps%20Engineer%20%E2%80%A2%20Cloud%20Infrastructure%20%E2%80%A2%20Kubernetes%20%26%20GitOps&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="C Nithish Reddy Header Banner" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0ea5e9&height=200&section=header&text=C%20Nithish%20Reddy&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=DevOps%20%7C%20Cloud%20%7C%20Kubernetes%20%7C%20Automation&descAlignY=58&descSize=18" width="100%"/>
+<a href="https://github.com/nithish-0608">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=%24+kubectl+get+engineer+nithish+-o+wide+%E2%9C%85;Scaling+ZEE5+Production+for+10M%2B+Concurrent+Streams+%F0%9F%8F%9F%EF%B8%8F;Kubernetes+%7C+Terraform+%7C+Argo+CD+%7C+GCP+%26+AWS+%E2%98%81%EF%B8%8F;Automate.+Deploy.+Monitor.+Improve.+%F0%9F%9A%80" alt="Typing Animation" />
+</a>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=Building+Reliable+Cloud+Infrastructure+%E2%98%81%EF%B8%8F;Automating+Deployments+%F0%9F%9A%80;Kubernetes+%7C+Terraform+%7C+AWS+%7C+GCP;Keeping+Production+Systems+Stable+%F0%9F%94%A7" alt="Typing SVG" />
+<a href="https://www.linkedin.com/in/nithish-reddy-354a47313">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:nithish.reddy.1606@gmail.com">
+<img src="https://img.shields.io/badge/Email-nithish.reddy.1606%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+<a href="https://github.com/nithish-0608?tab=repositories">
+<img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=nithish-0608&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 </div>
 
-<p align="center">
-<a href="https://www.linkedin.com/in/nithish-reddy-354a47313">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:nithish.reddy.1606@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/nithish-0608">
-<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+📊 Production Impact at a Glance
 
-👨‍💻 About Me
+<div align="center">
 
-class NithishReddy:
-    def __init__(self):
-        self.name       = "C Nithish Reddy"
-        self.role       = "DevOps Engineer"
-        self.experience = "1+ Year"
-        self.company    = "Zee Entertainment Enterprises Limited"
-        self.platform   = "ZEE5"
-        self.interests  = [
-            "DevOps",
-            "Cloud Infrastructure",
-            "Kubernetes",
-            "CI/CD",
-            "Infrastructure as Code"
-        ]
-        self.focus      = "Building scalable and reliable production systems"
-        self.contact    = "nithish.reddy.1606@gmail.com"
+🏟️ Peak Scale
 
-    def say_hi(self):
-        print("Automate. Deploy. Monitor. Improve. 🚀")
+🏗️ IaC Efficiency
+
+🔄 CI/CD Velocity
+
+⚡ SRE Reliability
+
+10M+ Concurrent
+
+~40% Faster
+
+~30% Less Manual
+
+~25% Faster MTTD
+
+FIFA 2026 Streaming on ZEE5
+
+Reusable Terraform GCP Modules
+
+GitHub Actions + Argo CD (3+ Envs)
+
+50+ Prod Incidents Resolved
+
+</div>
+
+☸️ Engineer Manifest (kubectl describe engineer nithish)
+
+apiVersion: career.nithish.dev/v1
+kind: DevOpsEngineer
+metadata:
+  name: c-nithish-reddy
+  role: DevOps Engineer
+  experience: 1+ Year
+  currentOrg: Zee Entertainment Enterprises Limited (ZEE5 OTT)
+  payroll: Engro Technologies Pvt. Limited
+  contact: nithish.reddy.1606@gmail.com
+spec:
+  mission: "Build resilient, automated, high-availability cloud production systems."
+  coreStack:
+    cloud: [GCP, GKE, Cloud Run, AWS, VPC, IAM, Load Balancing, Pub/Sub, Cloud SQL]
+    gitops: [Kubernetes, Docker, Terraform, GitHub Actions, Argo CD, Istio]
+    observability: [Google Cloud Monitoring, Cloud Logging, Grafana, Coralogix, NPAW]
+    scripting: [Python, Shell Scripting, SQL, Linux]
+  status:
+    phase: Running
+    availability: High
+    motto: "Automate. Deploy. Monitor. Improve."
 
 
-me = NithishReddy()
-me.say_hi()
+🧰 Cloud & DevOps Tech Stack
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=gcp,aws,kubernetes,docker,terraform,githubactions,git,linux,python,bash,grafana,mongodb,redis,kafka&perline=7" alt="Tech Stack Icons" />
+</div>
+
+Domain
+
+Technologies & Tools
+
+☁️ Cloud Platforms
 
 
-☁️ DevOps & Cloud Tech Stack
 
-☁️ Cloud Platforms & Services
+⚙️ Containers, IaC & GitOps
 
-⚙️ DevOps & CI/CD
 
-📊 Monitoring & Operations
 
-Monitoring: Google Cloud Monitoring · Google Cloud Logging · Grafana · Coralogix · NPAW
+📊 Observability & SRE
 
-💻 Programming & Scripting
 
-🗄️ Databases & Messaging
 
-🛠️ Other Tools & Concepts
+💻 Scripting, Data & Messaging
 
-Jira · Microsoft Excel · Agile/Scrum · Networking · Troubleshooting · Deployment · Incident Management · Performance Optimization · Infrastructure Automation · Istio · Service Mesh
+
+
+🛠️ Practices & Workflow
+
+Agile / Scrum Jira Networking Incident Management Performance Optimization Release Automation Troubleshooting
 
 🚀 Professional Experience
 
-☁️ DevOps Engineer — Zee Entertainment Enterprises Limited
+☁️ DevOps Engineer — Zee Entertainment Enterprises Limited (ZEE5)
 
-Payroll: Engro Technologies Pvt. Limited
-Sep 2025 – Present
+Payroll: Engro Technologies Pvt. Limited  |  Timeline: Sep 2025 – Present
 
-📺 Support and maintain the ZEE5 OTT platform across high-traffic environments, managing Kubernetes workloads, microservices, production deployments, and application availability.
+🏟️ High-Scale OTT Streaming (FIFA 2026): Supported hosting and live streaming of FIFA 2026 on ZEE5, maintaining scalable Kubernetes workloads and microservices built to handle 10M+ concurrent streaming requests during peak traffic.
 
-🏟️ Supported the successful hosting and streaming of FIFA 2026 on ZEE5, helping maintain scalable infrastructure capable of handling 10M+ concurrent streaming requests during peak traffic.
+🏗️ Infrastructure as Code (Terraform on GCP): Engineered reusable Terraform modules for VPCs, Cloud Storage, and IAM policies—reducing infrastructure provisioning effort by ~40%.
 
-🏗️ Developed and maintained Infrastructure as Code (IaC) using Terraform on GCP, creating reusable modules for VPCs, Cloud Storage, and IAM policies.
+🔄 CI/CD & GitOps Automation: Built and streamlined automated deployment pipelines with GitHub Actions, Docker, Kubernetes, and Argo CD, cutting manual deployment effort by ~30% and improving release consistency across 3+ environments.
 
-📉 Reduced infrastructure provisioning effort by approximately 40% through reusable Terraform modules.
+📊 Proactive Monitoring & Incident Response: Monitored production telemetry via Google Cloud Monitoring, Cloud Logging, Grafana, Coralogix, and NPAW, reducing average incident detection time by ~25% and resolving 50+ production incidents.
 
-🔄 Automated CI/CD pipelines using GitHub Actions, Docker, Kubernetes, and Argo CD, reducing manual deployment effort by approximately 30%.
+<details>
+<summary><b>🔍 Click to expand full GCP Services & Core Operations Scope</b></summary>
 
-🌐 Improved release consistency across 3+ environments through automated deployment workflows.
 
-📊 Monitored production applications and infrastructure using Google Cloud Monitoring, Cloud Logging, Grafana, Coralogix, and NPAW.
 
-⚡ Reduced average incident detection time by approximately 25% through proactive monitoring and alerting.
 
-🔧 Troubleshot and resolved 50+ production incidents involving Kubernetes, networking, cloud infrastructure, deployments, and application performance.
+GCP Production Services: GKE · Cloud Run · IAM · Pub/Sub · Artifact Registry · Cloud Storage · VPC · Load Balancing · Cloud SQL
 
-☁️ Worked with GCP services including GKE, Cloud Run, IAM, Pub/Sub, Artifact Registry, Cloud Storage, VPC, Load Balancing, and Cloud SQL.
+Day-to-Day Ownership: Kubernetes cluster operations, microservice rollouts, networking & latency troubleshooting, alerting rules, deployment stability, and service mesh (Istio) support.
 
-🔥 Featured Project
+</details>
 
-🎥 Violence Detection and Alert System
+🔥 Featured Research & Engineering Project
 
-Real-time violence detection using a hybrid deep learning pipeline.
+🎥 Violence Detection and Alert System  
 
-🧠 Developed a Python-based real-time violence detection system using YOLOv5, MobileNetV2, and ConvLSTM.
+Real-time video violence detection powered by a hybrid deep learning pipeline with automated security alerting.
 
-🎯 Achieved up to 95% detection accuracy across video streams.
+  [ Live Video Stream ] ──▶ [ YOLOv5 Object/Frame Detection ] ──▶ [ MobileNetV2 Feature Extraction ] ──▶ [ ConvLSTM Temporal Analysis ] ──▶ [ Real-Time Security Alert 🚨 ]
 
-🎞️ Processed sequential video frames for temporal analysis and improved real-time detection capabilities.
 
-⚡ Reduced analysis time by approximately 20% through pipeline optimization.
+🎯 Achieved up to 95% detection accuracy across real-time video streams using a hybrid YOLOv5 + MobileNetV2 + ConvLSTM architecture.
 
-🚨 Enabled timely security alerts based on detected violent activities.
+⚡ Optimized frame-processing pipeline to cut video analysis time by ~20% while preserving temporal accuracy.
 
-📚 Published research on the project at NCETET 2025, NIT Goa.
+📚 Research paper published at NCETET 2025, NIT Goa.
 
 Python YOLOv5 MobileNetV2 ConvLSTM Deep Learning Computer Vision
 
 🎓 Education
 
-🎓 Bachelor of Technology — Computer Science and Engineering
+Qualification
+
+Institution
+
+🎓 B.Tech — Computer Science & Engineering
 
 Amrita Vishwa Vidyapeetham
 
-📚 Higher Secondary Education
+📚 Higher Secondary Education (CBSE)
 
-Maharshi International Residential School — CBSE
+Maharshi International Residential School
 
 🏫 Secondary School Certificate
 
 B.V. Reddy Senior Secondary School
 
-📈 GitHub Stats
+📈 GitHub Analytics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=nithish-0608&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
-<img src="https://streak-stats.demolab.com/?user=nithish-0608&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=nithish-0608&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" width="48%" alt="GitHub Stats" />
+<img src="https://streak-stats.demolab.com/?user=nithish-0608&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" width="48%" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nithish-0608&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" width="48%" alt="Top Languages" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nithish-0608&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff" width="98%" alt="Contribution Activity Graph" />
 </p>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nithish-0608&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" width="48%" />
-
-</div>
-
-🏆 Core Expertise
-
-☁️ Cloud Infrastructure
-⚙️ DevOps & CI/CD
-🐳 Docker & Kubernetes
-🏗️ Infrastructure as Code
-🔄 Deployment Automation
-📊 Monitoring & Observability
-🔧 Production Troubleshooting
-🌐 Networking
-🚨 Incident Management
-📈 Performance Optimization
-
-
-🤝 Connect With Me
+🤝 Open to DevOps, SRE & Cloud Engineering Conversations
 
 <p align="center">
 <a href="https://www.linkedin.com/in/nithish-reddy-354a47313">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:nithish.reddy.1606@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+<img src="https://img.shields.io/badge/Email-Hire_%2F_Collaborate-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://github.com/nithish-0608">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitHub-Follow_%40nithish--0608-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 </p>
 
-<div align="center">
-
-🚀 Automate. Deploy. Monitor. Improve.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0ea5e9&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:0369a1,100:38bdf8&height=110&section=footer&text=Automate.%20Deploy.%20Monitor.%20Improve.&fontSize=18&fontColor=ffffff&fontAlignY=70" width="100%" alt="Footer Banner" />
 
 </div>
