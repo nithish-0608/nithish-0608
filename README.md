@@ -86,12 +86,7 @@ Secondary School Certificate — B.V. Reddy Senior Secondary School
 GitHub Activity
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=nithish-0608&show_icons=true&hide_border=true&bg_color=00000000&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1" width="48%" alt="GitHub Stats" />
-<img src="https://streak-stats.demolab.com/?user=nithish-0608&hide_border=true&background=00000000&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" width="48%" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nithish-0608&hide_border=true&bg_color=00000000&color=94a3b8&line=38bdf8&point=ffffff&area=true&area_color=0284c7" width="98%" alt="Activity Graph" />
+<img src="https://streak-stats.demolab.com/?user=nithish-0608&hide_border=true&background=00000000&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" width="520" alt="GitHub Streak" />
 </p>
 
 <div align="center">
