@@ -1,25 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 236" width="1000" height="236" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" fill="none">
   <defs>
-    <linearGradient id="hpBg" x1="0" y1="0" x2="1000" y2="236" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#060d1c"/>
-      <stop offset="55%" stop-color="#0d1b36"/>
-      <stop offset="100%" stop-color="#071124"/>
+    <radialGradient id="hpAura" cx="78%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arcGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
     </linearGradient>
-    <linearGradient id="logoGrad" x1="0" y1="0" x2="54" y2="54" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#3b82f6"/>
-      <stop offset="100%" stop-color="#1d4ed8"/>
-    </linearGradient>
-    <linearGradient id="ctaBg" x1="0" y1="0" x2="236" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#2563eb"/>
-      <stop offset="100%" stop-color="#0284c7"/>
-    </linearGradient>
-    <filter id="hpGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="4" result="b"/>
+    <filter id="sparkGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
@@ -27,75 +23,64 @@
   <style>
     .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     .mono { font-family: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace; }
-    @keyframes borderBeam {
-      0% { stroke-dashoffset: 2450; }
-      100% { stroke-dashoffset: 0; }
-    }
     @keyframes pulseDot {
       0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(1.35); }
+      50% { opacity: 0.4; transform: scale(1.4); }
     }
-    .beam-path {
-      stroke-dasharray: 180 2270;
-      animation: borderBeam 5.5s linear infinite;
+    @keyframes dashGlide {
+      to { stroke-dashoffset: -40; }
     }
     .pdot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out infinite; }
-    .p2 { animation-delay: 0.7s; }
-    .p3 { animation-delay: 1.4s; }
+    .glide { stroke-dasharray: 5 7; animation: dashGlide 2.2s linear infinite; }
   </style>
 
-  <!-- Base Card -->
-  <rect x="1.5" y="1.5" width="997" height="233" rx="20" fill="url(#hpBg)" stroke="#1e293b" stroke-width="1.5"/>
-  <!-- Animated Border Light Beam (Linear / Vercel style) -->
-  <rect class="beam-path" x="1.5" y="1.5" width="997" height="233" rx="20" stroke="#38bdf8" stroke-width="2" filter="url(#hpGlow)"/>
+  <!-- Frameless Soft Radial Glow (No Outer Box!) -->
+  <ellipse cx="770" cy="125" rx="230" ry="118" fill="url(#hpAura)"/>
 
-  <!-- Left Founder Section -->
-  <g transform="translate(34, 30)">
-    <!-- Brand Mark -->
-    <rect width="54" height="54" rx="14" fill="url(#logoGrad)" filter="url(#hpGlow)"/>
-    <text x="27" y="37" text-anchor="middle" class="sans" font-size="27" font-weight="800" fill="#ffffff">H</text>
+  <!-- Sleek Vertical Left Accent Bar -->
+  <rect x="24" y="24" width="3" height="202" rx="1.5" fill="url(#accentLine)"/>
 
-    <!-- Micro Label -->
-    <rect x="70" y="2" width="224" height="22" rx="11" fill="#091a2e" stroke="#38bdf8" stroke-opacity="0.45"/>
-    <circle class="pdot" cx="83" cy="13" r="3.2" fill="#10b981"/>
-    <text x="95" y="16.5" class="mono" font-size="9.8" font-weight="700" fill="#7dd3fc" letter-spacing="1">FLAGSHIP VENTURE · FOUNDER</text>
+  <!-- Left Editorial Founder Story (Zero Numbers, Zero Cloud Words, Zero Boxes) -->
+  <g transform="translate(48, 36)">
+    <circle class="pdot" cx="5" cy="0" r="3.8" fill="#10b981" filter="url(#sparkGlow)"/>
+    <text x="18" y="4" class="mono" font-size="11" font-weight="700" fill="#6ee7b7" letter-spacing="2.2">FOUNDER &amp; CREATOR</text>
 
-    <!-- Brand Name & Domain -->
-    <text x="70" y="51" class="sans" font-size="28" font-weight="800" fill="#ffffff" letter-spacing="-0.5">HirePathway</text>
-    <text x="246" y="50" class="mono" font-size="13.5" font-weight="700" fill="#38bdf8">hirepathwayjobs.in</text>
+    <text x="0" y="46" class="sans" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-0.8">HirePathway</text>
+    <text x="234" y="45" class="mono" font-size="14" font-weight="600" fill="#38bdf8">hirepathwayjobs.in</text>
 
-    <!-- Description -->
-    <text x="0" y="88" class="sans" font-size="14" fill="#cbd5e1">Independent early-career platform built for students, graduates &amp; freshers worldwide.</text>
-    <text x="0" y="110" class="sans" font-size="13.5" fill="#94a3b8">Hand-checked entry-level jobs, remote internships &amp; 13 free ATS / AI career playbooks.</text>
+    <text x="0" y="84" class="sans" font-size="15.5" font-weight="500" fill="#e2e8f0">Starting a career should never feel like navigating noise and guesswork.</text>
+    <text x="0" y="110" class="sans" font-size="14" fill="#94a3b8">I founded HirePathway to give students and fresh graduates a clear, trusted bridge</text>
+    <text x="0" y="132" class="sans" font-size="14" fill="#94a3b8">to their first real opportunity — hand-checked entry-level roles, direct official</text>
+    <text x="0" y="154" class="sans" font-size="14" fill="#94a3b8">applications, and practical career playbooks built to turn preparation into offers.</text>
 
-    <!-- CTA & Stack Tag -->
-    <g transform="translate(0, 134)">
-      <rect width="228" height="40" rx="11" fill="url(#ctaBg)"/>
-      <text x="114" y="24.5" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#ffffff" letter-spacing="0.3">EXPLORE PLATFORM  ↗</text>
-
-      <rect x="242" y="5" width="306" height="30" rx="8" fill="#070e1d" stroke="#1e293b"/>
-      <text x="395" y="23.5" text-anchor="middle" class="mono" font-size="10.5" fill="#93c5fd">NODE.JS SSG · TECHNICAL SEO / AEO / GEO</text>
-    </g>
+    <text x="0" y="192" class="mono" font-size="12.5" font-weight="700" fill="#38bdf8" letter-spacing="0.8">EXPLORE HIREPATHWAYJOBS.IN  &#x2197;</text>
   </g>
 
-  <!-- Right Feature Modules (Crisp Vector Indicators, Zero Emojis) -->
-  <g transform="translate(618, 28)">
-    <!-- Module 1 -->
-    <rect x="0" y="0" width="348" height="52" rx="12" fill="#081020" stroke="#1e293b"/>
-    <circle class="pdot" cx="22" cy="26" r="4" fill="#38bdf8"/>
-    <text x="38" y="23" class="sans" font-size="13.5" font-weight="700" fill="#ffffff">Verified Entry-Level Jobs &amp; Internships</text>
-    <text x="38" y="40" class="mono" font-size="10" fill="#7dd3fc">Direct employer apply links · Zero fees</text>
+  <!-- Right Side: Frameless Animated Rising Pathway Arc (Symbolizing Campus -> Career) -->
+  <g transform="translate(650, 22)">
+    <!-- Subtle Horizon & Rising Pathway Curves -->
+    <path d="M 20 188 C 100 185, 145 140, 200 98 C 245 64, 280 42, 322 34" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="6" stroke-linecap="round"/>
+    <path class="glide" d="M 20 188 C 100 185, 145 140, 200 98 C 245 64, 280 42, 322 34" stroke="url(#arcGrad)" stroke-width="2.2" stroke-linecap="round"/>
 
-    <!-- Module 2 -->
-    <rect x="0" y="64" width="348" height="52" rx="12" fill="#081020" stroke="#1e293b"/>
-    <circle class="pdot p2" cx="22" cy="90" r="4" fill="#10b981"/>
-    <text x="38" y="87" class="sans" font-size="13.5" font-weight="700" fill="#ffffff">13 Free Career &amp; AI Roadmaps</text>
-    <text x="38" y="104" class="mono" font-size="10" fill="#6ee7b7">ATS Resumes · STAR Prep · 2027 AI Engineer</text>
+    <!-- Gliding Light Orb Travelling Up the Career Pathway -->
+    <circle r="5" fill="#7dd3fc" filter="url(#sparkGlow)">
+      <animateMotion dur="4.2s" repeatCount="indefinite" path="M 20 188 C 100 185, 145 140, 200 98 C 245 64, 280 42, 322 34"/>
+    </circle>
+    <circle r="3.5" fill="#34d399" filter="url(#sparkGlow)">
+      <animateMotion dur="4.2s" begin="2.1s" repeatCount="indefinite" path="M 20 188 C 100 185, 145 140, 200 98 C 245 64, 280 42, 322 34"/>
+    </circle>
 
-    <!-- Module 3 -->
-    <rect x="0" y="128" width="348" height="52" rx="12" fill="#081020" stroke="#1e293b"/>
-    <circle class="pdot p3" cx="22" cy="154" r="4" fill="#818cf8"/>
-    <text x="38" y="151" class="sans" font-size="13.5" font-weight="700" fill="#ffffff">Resume, Portfolio &amp; Mock Interviews</text>
-    <text x="38" y="168" class="mono" font-size="10" fill="#c4b5fd">Automated static builds · Global reach</text>
+    <!-- Milestone Nodes along the Curve (Frameless Floating Dots + Labels) -->
+    <circle cx="24" cy="188" r="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <text x="38" y="192" class="mono" font-size="10.5" font-weight="700" fill="#94a3b8" letter-spacing="1">PREPARATION</text>
+
+    <circle cx="152" cy="134" r="5.5" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <text x="168" y="138" class="mono" font-size="10.5" font-weight="700" fill="#bae6fd" letter-spacing="1">VERIFIED ROLES</text>
+
+    <circle cx="256" cy="60" r="5.5" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+    <text x="148" y="64" class="mono" font-size="10.5" font-weight="700" fill="#a7f3d0" letter-spacing="1">DIRECT APPLY</text>
+
+    <circle class="pdot" cx="322" cy="34" r="7" fill="#10b981" filter="url(#sparkGlow)"/>
+    <text x="322" y="16" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#ffffff" letter-spacing="1.4">FIRST OFFER</text>
   </g>
 </svg>
