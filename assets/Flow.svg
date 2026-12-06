@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 175" width="1000" height="175" fill="none">
+  <defs>
+    <linearGradient id="sineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#818cf8" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#34d399" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.25"/>
+    </linearGradient>
+    <filter id="nodeGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .mono { font-family: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace; }
+    @keyframes flowDash { to { stroke-dashoffset: -36; } }
+    @keyframes breathe {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.22); opacity: 1; }
+    }
+    .stream { stroke-dasharray: 5 7; animation: flowDash 1.6s linear infinite; }
+    .ring { transform-box: fill-box; transform-origin: center; animation: breathe 3s ease-in-out infinite; }
+    .r2 { animation-delay: 0.6s; }
+    .r3 { animation-delay: 1.2s; }
+    .r4 { animation-delay: 1.8s; }
+    .r5 { animation-delay: 2.4s; }
+  </style>
+
+  <!-- Frameless Kicker -->
+  <text x="500" y="22" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#64748b" letter-spacing="2.4">PRODUCTION DELIVERY &amp; CLOUD ARCHITECTURE</text>
+
+  <!-- Smooth Organic Sine Flow Path (Zero Boxes!) -->
+  <path d="M 70 92 C 165 52, 235 52, 300 92 C 365 132, 435 132, 500 92 C 565 52, 635 52, 700 92 C 765 132, 835 132, 930 92"
+        stroke="url(#sineGrad)" stroke-opacity="0.22" stroke-width="5" stroke-linecap="round"/>
+  <path class="stream" d="M 70 92 C 165 52, 235 52, 300 92 C 365 132, 435 132, 500 92 C 565 52, 635 52, 700 92 C 765 132, 835 132, 930 92"
+        stroke="url(#sineGrad)" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Continuous Flowing Light Pulses along the Sine Curve -->
+  <circle r="4.5" fill="#38bdf8" filter="url(#nodeGlow)">
+    <animateMotion dur="4.5s" repeatCount="indefinite"
+      path="M 70 92 C 165 52, 235 52, 300 92 C 365 132, 435 132, 500 92 C 565 52, 635 52, 700 92 C 765 132, 835 132, 930 92"/>
+  </circle>
+  <circle r="4" fill="#34d399" filter="url(#nodeGlow)">
+    <animateMotion dur="4.5s" begin="2.25s" repeatCount="indefinite"
+      path="M 70 92 C 165 52, 235 52, 300 92 C 365 132, 435 132, 500 92 C 565 52, 635 52, 700 92 C 765 132, 835 132, 930 92"/>
+  </circle>
+
+  <!-- 5 Floating Luminous Orbital Nodes (No Rectangles!) -->
+  <g transform="translate(100, 82)">
+    <circle class="ring" r="14" fill="#0c1c36" stroke="#38bdf8" stroke-width="1.8" filter="url(#nodeGlow)"/>
+    <circle r="4" fill="#38bdf8"/>
+    <text x="0" y="34" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#ffffff">GitHub Actions</text>
+    <text x="0" y="50" text-anchor="middle" class="mono" font-size="9.5" fill="#7dd3fc">CI PIPELINES</text>
+  </g>
+
+  <g transform="translate(300, 92)">
+    <circle class="ring r2" r="14" fill="#0c1c36" stroke="#38bdf8" stroke-width="1.8" filter="url(#nodeGlow)"/>
+    <circle r="4" fill="#7dd3fc"/>
+    <text x="0" y="-26" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#ffffff">Docker &amp; Registry</text>
+    <text x="0" y="-42" text-anchor="middle" class="mono" font-size="9.5" fill="#7dd3fc">CONTAINERS</text>
+  </g>
+
+  <g transform="translate(500, 92)">
+    <circle class="ring r3" r="16" fill="#17153b" stroke="#818cf8" stroke-width="2" filter="url(#nodeGlow)"/>
+    <circle r="5" fill="#a78bfa"/>
+    <text x="0" y="36" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#ffffff">Argo CD &amp; Terraform</text>
+    <text x="0" y="52" text-anchor="middle" class="mono" font-size="9.5" fill="#c4b5fd">GITOPS · IAC</text>
+  </g>
+
+  <g transform="translate(700, 92)">
+    <circle class="ring r4" r="15" fill="#0b2442" stroke="#38bdf8" stroke-width="2" filter="url(#nodeGlow)"/>
+    <circle r="4.5" fill="#38bdf8"/>
+    <text x="0" y="-26" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#ffffff">GKE · Cloud Run · Istio</text>
+    <text x="0" y="-42" text-anchor="middle" class="mono" font-size="9.5" fill="#bae6fd">10M+ RUNTIME</text>
+  </g>
+
+  <g transform="translate(900, 102)">
+    <circle class="ring r5" r="14" fill="#06281e" stroke="#34d399" stroke-width="1.8" filter="url(#nodeGlow)"/>
+    <circle r="4" fill="#34d399"/>
+    <text x="0" y="34" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#ffffff">Grafana · Coralogix</text>
+    <text x="0" y="50" text-anchor="middle" class="mono" font-size="9.5" fill="#6ee7b7">OBSERVABILITY</text>
+  </g>
+</svg>
